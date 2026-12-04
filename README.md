@@ -1,78 +1,131 @@
-# 🧠 Conversor de Arquivos Leve e Prático
 
-Este projeto foi criado com um propósito simples e importante: oferecer uma ferramenta de conversão de arquivos, 
-especialmente útil para **professores** e usuários que não querem (ou não podem) instalar programas pesados.
+# Conversor de Arquivos — Leve e Prático
 
-O conversor é leve, direto ao ponto e roda via **linha de comando (CMD)**, usando a biblioteca `pyinstaller` para gerar um executável simples e portátil.
+Este projeto foi criado com um propósito simples e importante: oferecer uma ferramenta de conversão de arquivos, especialmente útil para **professores** e usuários que não querem ou não podem instalar programas pesados.
+
+O conversor é leve, direto ao ponto e funciona por meio da **linha de comando (CMD)**, utilizando o `PyInstaller` para gerar um arquivo executável simples e portátil.
 
 ---
 
-## 🔄 Tipos de Arquivos Suportados
+## Tipos de arquivos suportados
 
-O programa consegue converter entre os seguintes formatos:
+O programa permite a conversão entre os seguintes formatos:
 
-### 🖼️ Imagens
+### Imagens
+
 - `JPEG`
 - `PNG`
 - `BMP`
 - `GIF`
 
-### 📄 Documentos
+### Documentos
+
 - `DOCX`
 - `PDF`
 
-### 📊 Planilhas
+### Planilhas
+
 - `XLSX`
 - `CSV`
 
 ---
 
-## 📌Como instalar e usar - Arquivo baixado em zip
-1 - Extraia o arquivo  > Conversor-arquivos-main
+## Como instalar e utilizar
 
-2 - Abra à pasta no vscode 
+### 1. Extraia o arquivo ZIP
 
-3 - Com o código aberto, abra o terminal e digite para instalar o pyinstaller:
+Extraia o arquivo baixado para obter a pasta `Conversor-arquivos-main`.
 
-        pip install pyinstaller
+### 2. Abra o projeto
 
-4 - Gerando o arquivo .exe:
+Abra a pasta do projeto no Visual Studio Code (VS Code).
 
-        pyinstaller --onefile --paths=. converter.py
-        "Criara uma pasta chamada `dist/` dentro do projeto esse é o arquivo .exe
+### 3. Instale o PyInstaller
 
-5 - Adicione o caminho completo do `dist/` ao PATH do sistema:
+Com o projeto aberto, acesse o terminal e execute:
 
-        1. Entre nas configurações avançadas do sistema
-        2. Na seção Path, clique em novo
-        3. Adicione o caminho completo da pasta do `dist/`
-                por exemplo: C:\Users\souldiogo\Dowlaods\minha_pasta\convert\dist
+```bash
+pip install pyinstaller
+```
 
-6 - Por fim, abra o terminal (cmd) e digite:
-        converter
-        
+### 4. Gere o arquivo executável (.exe)
+
+Execute o seguinte comando:
+
+```bash
+pyinstaller --onefile --paths=. converter.py
+```
+
+Após a conclusão, será criada uma pasta chamada `dist/` dentro do projeto, contendo o arquivo executável `converter.exe`.
+
+### 5. Adicione o executável ao PATH do sistema
+
+Para utilizar o conversor diretamente pelo CMD:
+
+1. Acesse as configurações avançadas do sistema.
+2. Abra a opção **Variáveis de Ambiente**.
+3. Localize a variável `Path` e clique em **Editar**.
+4. Clique em **Novo**.
+5. Adicione o caminho completo da pasta `dist/`.
+6. Salve as alterações.
+
+Exemplo de caminho:
+
+```text
+C:\Users\souldiogo\Downloads\Conversor-arquivos-main\dist
+```
+
+### 6. Execute o conversor
+
+Abra uma nova janela do Prompt de Comando (CMD) e digite:
+
+```bash
+converter
+```
+
 ---
-    
-📝 Observação: Sempre que for converter um arquivo, informe o formato original dele. 
-Por exemplo, se o arquivo se chama notas_do_ano.pdf, o sistema vai entender que ele é um PDF e vai convertê-lo para .docx automaticamente.
 
-Se o seu arquivo estiver em um pendrive, o caminho pode variar dependendo da letra atribuída ao dispositivo. Aqui vão dois exemplos:
-Quando o arquivo estiver diretamente no pendrive (sem estar em uma pasta):
-    D:\Documento.docx
-Quando o arquivo estiver dentro de uma pasta no pendrive:
-    D:\MeusArquivos\PDFs\relatorio.pdf
+## Observações
+
+Sempre que for converter um arquivo, informe seu nome juntamente com a extensão original.
+
+Por exemplo:
+
+```text
+notas_do_ano.pdf
+```
+
+O sistema identificará que o arquivo está no formato PDF e realizará sua conversão para DOCX automaticamente.
+
+### Conversão de arquivos em um pendrive
+
+Caso o arquivo esteja armazenado em um pendrive, o caminho poderá variar de acordo com a letra atribuída ao dispositivo pelo Windows.
+
+**Arquivo localizado diretamente no pendrive:**
+
+```text
+D:\Documento.docx
+```
+
+**Arquivo localizado dentro de uma pasta no pendrive:**
+
+```text
+D:\MeusArquivos\PDFs\relatorio.pdf
+```
 
 ---
-## 👨‍💻 Autor
+
+## Autor
+
 <table>
   <tr>
     <td align="center">
       <a href="https://github.com/souldiogo">
-        <img src="https://github.com/souldiogo.png" width="100" height="100" style="border-radius:50%" alt="Foto de souldiogo"/>
+        <img src="https://github.com/souldiogo.png" width="100" alt="Marcos Diogo"/>
       </a>
     </td>
     <td>
-      <b>souldiogo</b><br/>
+      <b>Marcos Diogo (souldiogo)</b><br><br>
       <a href="https://github.com/souldiogo">
         <img src="https://img.shields.io/badge/GitHub-souldiogo-181717?style=flat&logo=github" alt="GitHub"/>
       </a>
